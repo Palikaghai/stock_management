@@ -15,7 +15,7 @@ SmartStock is an ASP.NET Core MVC inventory management app built with C#, Entity
 ## Requirements
 
 - .NET 10 SDK
-- SQL Server LocalDB (included with Visual Studio), or a SQL Server instance
+- SQL Server LocalDB 
 
 ## Run locally
 
