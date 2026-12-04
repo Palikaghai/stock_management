@@ -29,12 +29,7 @@ dotnet run
 
 Open the HTTP URL printed by `dotnet run` (the included launch profile uses `http://localhost:5188`). Register an account from the sign-in page to access the inventory.
 
-The default connection string in `appsettings.json` uses SQL Server LocalDB and a database named `SmartStockDb`. For a different database, override `ConnectionStrings__DefaultConnection` with an environment variable. For example, in PowerShell:
 
-```powershell
-$env:ConnectionStrings__DefaultConnection = "Server=YOUR_SERVER;Database=SmartStockDb;Trusted_Connection=True;TrustServerCertificate=True"
-dotnet run
-```
 
 Never commit production credentials.
 
