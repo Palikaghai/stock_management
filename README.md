@@ -55,7 +55,7 @@ dotnet tool run dotnet-ef migrations add MigrationName
 dotnet tool run dotnet-ef database update
 ```
 
-The repository-local EF CLI version is pinned to 10.0.0 in `dotnet-tools.json`.
+
 
 ## Build
 
