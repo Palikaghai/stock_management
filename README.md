@@ -55,8 +55,6 @@ dotnet tool run dotnet-ef migrations add MigrationName
 dotnet tool run dotnet-ef database update
 ```
 
-
-
 ## Build
 
 ```powershell
